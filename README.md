@@ -6,7 +6,7 @@ Many upcoming features are planned and are currently available to view in the co
 
 # Changelog
 - v2.2.0
-  + The first public release.
+  + The first public release
 
 - v2.3.0
   + Added a shuffle feature
