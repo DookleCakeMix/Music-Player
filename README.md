@@ -15,3 +15,8 @@ Many upcoming features are planned and are currently available to view in the co
 - v2.4.0
   + Created a more professional and easier system for infinite looping
   + Reworded the prefix requirement example for when shuffling is disabled
+
+- v2.4.1
+  + Modified the display for the current song for when playing in order
+  + Patched the loop conditions causing the player to end early
+  + Fixed the non-shuffler warning and counter not resetting on next repeat
