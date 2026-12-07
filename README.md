@@ -11,3 +11,7 @@ Many upcoming features are planned and are currently available to view in the co
 - v2.3.0
   + Added a feature to disable shuffling
   + Fixed the 'BatConsole.print_error' bug
+
+- v2.4.0
+  + Created a more professional and easier system for infinite looping
+  + Reworded the prefix requirement example for when shuffling is disabled
