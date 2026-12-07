@@ -1,5 +1,9 @@
 # Music Player
-A simple lightweight python music player. Was first created as a passion project and is now released for public usage.
+A simple lightweight python music player. Was first created as a passion project and is now released for public usage. For why it should be used over other standard popular options is because it requires the least amount of resources in comparison.
+
+# Requirements
+- Windows (+10)
+- [Python](https://www.python.org/downloads/latest/pymanager/) (>3.13)
 
 # Notice
 Many upcoming features are planned and are currently available to view in the comments at the bottom of the program.
