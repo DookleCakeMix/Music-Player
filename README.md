@@ -9,5 +9,5 @@ Many upcoming features are planned and are currently available to view in the co
   + The first public release
 
 - v2.3.0
-  + Added a shuffle feature
+  + Added a feature to disable shuffling
   + Fixed the 'BatConsole.print_error' bug
