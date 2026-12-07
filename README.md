@@ -24,3 +24,7 @@ Many upcoming features are planned and are currently available to view in the co
   + Modified the display for the current song for when playing in order
   + Patched the loop conditions causing the player to end early
   + Fixed the non-shuffler warning and counter not resetting on next repeat
+
+- v2.5.0
+  + Brought in new configs for displaying how the current/remaining/etc songs/playlist/etc should show
+  + Removed the bug for the current song display cutting off the beginning of the name
