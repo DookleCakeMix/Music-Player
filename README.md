@@ -28,3 +28,7 @@ Many upcoming features are planned and are currently available to view in the co
 - v2.5.0
   + Brought in new configs for displaying how the current/remaining/etc songs/playlist/etc should show
   + Removed the bug for the current song display cutting off the beginning of the name
+
+- v2.5.1
+  + Renamed the 'fraction' value for showing the playlist tracks
+  + Resolved a left over loop condition issue hiding the amount left
